@@ -1,0 +1,1 @@
+Note: The `prophet` package may require special installation steps on Windows (it can be `prophet` or `fbprophet` depending on versions). If you hit wheels/build issues, consider using a Linux-based environment or WSL.

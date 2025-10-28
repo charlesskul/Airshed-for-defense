@@ -1,0 +1,19 @@
+{
+  "name": "air-monitoring-system-root",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "eslint services/frontend/src services/backend/src --ext .ts,.tsx",
+    "format": "prettier --write \"services/frontend/**/*.{ts,tsx,js,jsx,json,css}\" \"services/backend/**/*.{ts,tsx,js,json}\""
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.46.2",
+    "@typescript-eslint/parser": "^8.46.2",
+    "eslint": "^9.38.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "prettier": "^3.6.2"
+  }
+}

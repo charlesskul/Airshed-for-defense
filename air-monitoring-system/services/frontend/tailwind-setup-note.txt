@@ -1,0 +1,5 @@
+After installing dependencies, initialize Tailwind (if you prefer CLI):
+
+npx tailwindcss init -p
+
+This will create `tailwind.config.js` and `postcss.config.js` if not present.
