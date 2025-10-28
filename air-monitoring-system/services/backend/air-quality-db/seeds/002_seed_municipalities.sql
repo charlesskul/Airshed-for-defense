@@ -1,0 +1,16 @@
+INSERT INTO municipalities (name, province_id) VALUES
+('Angeles City', 1),
+('Baler', 2),
+('Cabanatuan City', 3),
+('Capas', 4),
+('City of San Fernando', 5),
+('Guagua', 6),
+('Mabalacat City', 1),
+('Malolos City', 2),
+('San Jose City', 3),
+('San Fernando', 4),
+('San Simon', 5),
+('Tarlac City', 6),
+('Tarlac', 4),
+('Bataan', 2),
+('Zambales', 3);
