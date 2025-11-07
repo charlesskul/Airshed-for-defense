@@ -35,10 +35,18 @@ const ProvinceCard: React.FC<ProvinceCardProps> = ({ data }) => {
                 </span>
               </div>
               
-              <div className="pt-2 border-t border-slate-200">
+              <div className="pt-2 border-t border-slate-200 space-y-1">
                 <div className="flex justify-between text-xs">
                   <span className="text-slate-500">PM2.5:</span>
                   <span className="font-medium">{data.latest_pm25.toFixed(1)} μg/m³</span>
+                </div>
+                <div className="flex justify-between text-xs">
+                  <span className="text-slate-500">PM10:</span>
+                  <span className="font-medium">{data.latest_pm10.toFixed(1)} μg/m³</span>
+                </div>
+                <div className="flex justify-between text-xs">
+                  <span className="text-slate-500">NO₂:</span>
+                  <span className="font-medium">{data.latest_no2.toFixed(1)} ppb</span>
                 </div>
               </div>
             </div>

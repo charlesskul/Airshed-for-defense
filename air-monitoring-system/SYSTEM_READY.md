@@ -12,7 +12,7 @@ Your functional 30% demonstration system for the A.I.R. project is now ready for
 - ✅ Full Express server with TypeScript
 - ✅ RESTful API endpoints for air quality data
 - ✅ WebSocket support for real-time updates
-- ✅ Mock data for all 7 Central Luzon provinces
+- ✅ Mock data for Central Luzon Airshed (4 provinces: Bataan, Bulacan, Pampanga, Tarlac)
 - ✅ Historical data generation (24h, 7d, 30d)
 - ✅ Error handling middleware
 - ✅ CORS configuration
@@ -119,16 +119,18 @@ Your functional 30% demonstration system for the A.I.R. project is now ready for
 ## 🎯 What to Show in Your Presentation
 
 1. **Main Dashboard** (http://localhost:5173)
-   - All 7 provinces displayed
+   - All 4 airshed provinces displayed
    - Color-coded AQI gauges
    - Real-time timestamps
-   - PM2.5 values
+   - Primary pollutants: PM2.5 & PM10
+   - Additional pollutants: NO₂, SO₂, CO, O₃
 
 2. **Key Features**
    - Responsive design (resize browser)
    - Auto-refresh (wait 60 seconds)
    - Professional UI
    - Alert banner (if hazardous AQI)
+   - Comprehensive 6-pollutant tracking
 
 3. **Technical Architecture**
    - Three-tier microservices
@@ -144,14 +146,19 @@ Your functional 30% demonstration system for the A.I.R. project is now ready for
 
 ## 📊 Demo Data Included
 
-### Provinces with Mock Data:
-1. **Aurora** - AQI: ~45 (Good)
-2. **Bataan** - AQI: ~68 (Moderate)
-3. **Bulacan** - AQI: ~92 (Moderate)
-4. **Nueva Ecija** - AQI: ~55 (Moderate)
-5. **Pampanga** - AQI: ~105 (Unhealthy for Sensitive Groups)
-6. **Tarlac** - AQI: ~72 (Moderate)
-7. **Zambales** - AQI: ~38 (Good)
+### Central Luzon Airshed Provinces (4 provinces as per thesis):
+1. **Bataan** - AQI: ~68 (Moderate)
+2. **Bulacan** - AQI: ~92 (Moderate)
+3. **Pampanga** - AQI: ~105 (Unhealthy for Sensitive Groups)
+4. **Tarlac** - AQI: ~72 (Moderate)
+
+**Primary Pollutants Tracked (All 6 EPA Criteria):**
+- **PM₂.₅** (Fine Particulate Matter - 2.5 micrometers) - Primary focus
+- **PM₁₀** (Coarse Particulate Matter - 10 micrometers) - Primary focus
+- **NO₂** (Nitrogen Dioxide) - From combustion sources
+- **SO₂** (Sulfur Dioxide) - Industrial emissions
+- **CO** (Carbon Monoxide) - Incomplete combustion
+- **O₃** (Ground-level Ozone) - Photochemical reactions
 
 ---
 
@@ -169,14 +176,16 @@ Your functional 30% demonstration system for the A.I.R. project is now ready for
 ## 📝 Important Notes for Presentation
 
 ### What Works:
-✅ Regional dashboard with all provinces
+✅ Regional dashboard with 4 airshed provinces (Bataan, Bulacan, Pampanga, Tarlac)
 ✅ Real-time data display
 ✅ AQI color coding  
+✅ All 6 EPA criteria pollutants tracked (PM2.5, PM10, NO₂, SO₂, CO, O₃)
+✅ PM2.5 and PM10 emphasized as primary focus
 ✅ Responsive design
 ✅ Auto-refresh (every 60 seconds)
 ✅ REST API endpoints
 ✅ WebSocket connection
-✅ ML prediction endpoint
+✅ ML prediction endpoint (ensemble: time series + regression)
 
 ### What's Coming (Full 100%):
 - Interactive map with clustering

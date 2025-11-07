@@ -1,6 +1,11 @@
 import { Request, Response } from 'express';
 import { mockRegionalData, generateHistoricalData } from '../data/mockData';
 
+/**
+ * Get regional overview for all 4 Central Luzon Airshed provinces
+ * Returns current AQI and all 6 EPA criteria pollutants (PM2.5, PM10, NO2, SO2, CO, O3)
+ * Coverage: Bataan, Bulacan, Pampanga, Tarlac
+ */
 export const getRegionalOverview = async (req: Request, res: Response) => {
   try {
     // Simulate slight random variations to show "live" data
@@ -23,6 +28,12 @@ export const getRegionalOverview = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Get historical data for a specific monitoring location
+ * Includes all 6 pollutants tracked over specified time range
+ * @param locationId - Monitoring station ID
+ * @param range - Time range: '24h' (default), '7d', or '30d'
+ */
 export const getLocationHistorical = async (req: Request, res: Response) => {
   try {
     const { locationId } = req.params;
@@ -44,6 +55,11 @@ export const getLocationHistorical = async (req: Request, res: Response) => {
   }
 };
 
+/**
+ * Get latest air quality reading for a specific monitoring location
+ * Returns comprehensive data including all 6 EPA criteria pollutants
+ * @param locationId - Monitoring station ID
+ */
 export const getLocationLatest = async (req: Request, res: Response) => {
   try {
     const { locationId } = req.params;

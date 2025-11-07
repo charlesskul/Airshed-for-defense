@@ -38,6 +38,11 @@ export interface RegionalOverview {
   location_name: string;
   latest_aqi: number;
   latest_pm25: number;
+  latest_pm10: number;
+  latest_no2: number;
+  latest_so2: number;
+  latest_co: number;
+  latest_o3: number;
   timestamp: Date;
   latitude: number;
   longitude: number;

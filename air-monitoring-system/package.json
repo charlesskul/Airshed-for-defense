@@ -15,5 +15,9 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.0.1",
     "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "pdf-merger-js": "^5.1.2",
+    "puppeteer": "^24.27.0"
   }
 }
